@@ -84,3 +84,7 @@ Bootstrap uncertainty concerns a resampled recipient population conditional on a
 The submitted PDF was rendered page by page and visually inspected. Numerical estimates in the report are based on the saved tables. The ninth outcome replication is not excluded or winsorized. The primary analysis remains the proposal's quadratic RA/logistic IPW/DR comparison even when a sensitivity alternative has lower oracle error. The code does not claim to run DoWhy refuters; the cited DoWhy guide motivates the distinction between sensitivity exercises and proof of identification.
 
 Original proposal details are extended into a completed report. Fixed model specifications replace the proposal's possible tuning budget. Both a notebook and reusable scripts are provided. References and detailed limitations appear in the final report. The source book/repository's unrelated files and existing local edits are outside this project.
+
+## Revised plain-language report
+
+The [26-page revised reader report](plain_language/revised/final_project_report_plain_language.pdf) presents the ATT/CATE narrative, a verified covariate dictionary, expanded EDA and DAGs, and exploratory CATE evaluation along birth weight, prematurity, and maternal age. The original primary model results are retained. See [revision reproduction instructions](plain_language/revised/README.md) for the additional source checks, descriptive summaries, and report builder.

@@ -1,0 +1,2 @@
+# Install the original project requirements-lock.txt first.
+pyreadr==0.5.9
