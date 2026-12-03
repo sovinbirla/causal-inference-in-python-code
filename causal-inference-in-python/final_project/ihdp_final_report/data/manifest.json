@@ -1,0 +1,65 @@
+{
+  "revision": "9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd",
+  "files": [
+    {
+      "file": "ihdp_npci_1.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_1.csv",
+      "sha256": "2bdc8b94fdf2f669b1d3d49325fd9359d88418566545003867841312a1653411",
+      "bytes": 161908
+    },
+    {
+      "file": "ihdp_npci_2.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_2.csv",
+      "sha256": "36db2f3d002250bc95e5214477718c939fbe7dfe8df573c4050d8b246d314042",
+      "bytes": 161741
+    },
+    {
+      "file": "ihdp_npci_3.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_3.csv",
+      "sha256": "bd792ce0642468195b2c3f0cd4c521378d7d52d044f153e844d151a87e067518",
+      "bytes": 161557
+    },
+    {
+      "file": "ihdp_npci_4.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_4.csv",
+      "sha256": "ac04602a2f052af1211347bcaff87f7bab356a4a7f42f8c6a81edede51549006",
+      "bytes": 161748
+    },
+    {
+      "file": "ihdp_npci_5.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_5.csv",
+      "sha256": "8f9b3ef4b66e8f9dd240c9851233f4fb483c73c25b6d23c6459c666edb9cd691",
+      "bytes": 161738
+    },
+    {
+      "file": "ihdp_npci_6.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_6.csv",
+      "sha256": "e05192794201c8a8fe1e4a88f12d3367d3d6b568eadb46365557661bff00712e",
+      "bytes": 161972
+    },
+    {
+      "file": "ihdp_npci_7.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_7.csv",
+      "sha256": "246684bfc9e1258e5bdc59c3d1c13c0694a331d1f13026ff79f6c4605e6d3678",
+      "bytes": 162281
+    },
+    {
+      "file": "ihdp_npci_8.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_8.csv",
+      "sha256": "6e88b890ee4ed6274b8ea4285500dd0865ab71e17010ee505f7e2a2d507c4511",
+      "bytes": 161806
+    },
+    {
+      "file": "ihdp_npci_9.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_9.csv",
+      "sha256": "fe959d86a37be9278ef195fbf139b2b8af1b8246b3518208cd00b295d906a98f",
+      "bytes": 161720
+    },
+    {
+      "file": "ihdp_npci_10.csv",
+      "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_10.csv",
+      "sha256": "b9bce7e081f245b7689a3c2b5e4ed37162dca8cd596e0998b73ddc0ac92a4919",
+      "bytes": 161822
+    }
+  ]
+}

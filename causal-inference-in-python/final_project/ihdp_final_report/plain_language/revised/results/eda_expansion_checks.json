@@ -1,0 +1,19 @@
+{
+  "cohort_size": 747,
+  "treated": 139,
+  "controls": 608,
+  "treated_percent": 18.60776439089692,
+  "site_group_counts_sum_to_arm_sizes": true,
+  "baseline_and_treatment_identical_in_all_ten_versions": true,
+  "no_observations_removed": true,
+  "new_model_fits": false,
+  "site_pen_counts": {
+    "treated": 2,
+    "controls": 53
+  },
+  "site_was_counts": {
+    "treated": 38,
+    "controls": 80
+  },
+  "interpretation": "Descriptive EDA only. Relationships with factual outcomes do not identify CATE or effects of changing a baseline variable."
+}

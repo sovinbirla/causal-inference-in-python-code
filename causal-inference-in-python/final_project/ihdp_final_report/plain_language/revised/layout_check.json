@@ -1,0 +1,285 @@
+{
+  "expected": 31,
+  "actual": 31,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 2174,
+      "start": [
+        "Early developmental intervention",
+        "A causal analysis of IHDP | Revised plain-language report",
+        "Sovin Birla | Causal Models | December 2, 2026"
+      ]
+    },
+    {
+      "page": 2,
+      "characters": 1787,
+      "start": [
+        "Contents",
+        "Main narrative first; supporting detail afterward",
+        "1. The question and the two targets 3"
+      ]
+    },
+    {
+      "page": 3,
+      "characters": 2118,
+      "start": [
+        "1. The question and the two targets",
+        "One recipient average, followed by expected benefit for a profile",
+        "Suppose we could observe the same infant twice: once with the intervention and once without it."
+      ]
+    },
+    {
+      "page": 4,
+      "characters": 2367,
+      "start": [
+        "2. The data and what the benchmark makes possible",
+        "Real baseline information, simulated outcomes, and a separate answer key",
+        "Role Available information Use"
+      ]
+    },
+    {
+      "page": 5,
+      "characters": 1750,
+      "start": [
+        "3. EDA: what differs before adjustment?",
+        "Infant characteristics, maternal age, and observed outcomes",
+        "First outcome version. The first two panels use verified original baseline units. The outcome panel is simulated. Histogram"
+      ]
+    },
+    {
+      "page": 6,
+      "characters": 1751,
+      "start": [
+        "3.1. Who is in the data?",
+        "Start with cohort size and study-site representation",
+        "One shared cohort. Panel A shows actual sample sizes. Panel B uses percentages within each group so the larger control"
+      ]
+    },
+    {
+      "page": 7,
+      "characters": 1626,
+      "start": [
+        "3.2. Look beyond a single average",
+        "Distributions of all six numerical baseline variables",
+        "Boxes show the middle 50% of each group; the line is the median and the white diamond is the mean. Whiskers extend to"
+      ]
+    },
+    {
+      "page": 8,
+      "characters": 1640,
+      "start": [
+        "3.3. Baseline characteristics move together",
+        "Read the correlation map before interpreting individual predictors",
+        "Pearson correlations among the six numerical baseline variables, pooling all 747 records. Positive values mean higher"
+      ]
+    },
+    {
+      "page": 9,
+      "characters": 1931,
+      "start": [
+        "3.4. How do baseline profiles relate to observed",
+        "outcomes?",
+        "A descriptive view of the first simulated outcome setting"
+      ]
+    },
+    {
+      "page": 10,
+      "characters": 1592,
+      "start": [
+        "3.5. Why do the outcome versions look so different?",
+        "The baseline cohort stays fixed while simulated outcome mechanisms change",
+        "Four illustrative versions: 1 is the detailed example, 5 an intermediate setting, and 9-10 the difficult settings discussed later."
+      ]
+    },
+    {
+      "page": 11,
+      "characters": 1747,
+      "start": [
+        "4. Identification: the causal story",
+        "Connect the graph to these variables and to benchmark selection",
+        "Top: the working adjustment graph for the selected benchmark. X is a baseline block, not a claim that every included variable"
+      ]
+    },
+    {
+      "page": 12,
+      "characters": 2703,
+      "start": [
+        "5. Which variables are adjusted for, and why?",
+        "Baseline candidates, mediators, colliders, and the limits of the graph",
+        "Role Actual variables and treatment in the analysis"
+      ]
+    },
+    {
+      "page": 13,
+      "characters": 1872,
+      "start": [
+        "6. Primary estimator: regression adjustment",
+        "Predict the untreated alternative for the people who received treatment",
+        "Actual first-version calculation. The missing comparison is predicted for recipients, rather than replaced with the ordinary"
+      ]
+    },
+    {
+      "page": 14,
+      "characters": 1660,
+      "start": [
+        "7. Primary estimator: ATT weighting",
+        "Change the control comparison, then check that the design improves",
+        "A propensity score is the estimated chance of treatment given the baseline variables. Controls whose"
+      ]
+    },
+    {
+      "page": 15,
+      "characters": 1657,
+      "start": [
+        "8. What the ATT estimates say",
+        "Agreement near four in the first version, with meaningful differences in precision",
+        "Method ATT estimate 95% interval Absolute error"
+      ]
+    },
+    {
+      "page": 16,
+      "characters": 2251,
+      "start": [
+        "9. Evaluate against known effects, not just other",
+        "estimates",
+        "Two targets require two different accuracy checks"
+      ]
+    },
+    {
+      "page": 17,
+      "characters": 1564,
+      "start": [
+        "10. The stress test: the ninth outcome version",
+        "The same balanced design can face a much harder outcome relationship",
+        "Known recipient profile effects in versions 1 and 9, shown on separate, clearly labeled scales. Both average four, but their"
+      ]
+    },
+    {
+      "page": 18,
+      "characters": 2499,
+      "start": [
+        "11. Make the CATE question explicit",
+        "Which baseline profiles have different expected benefits, and can models recover that?",
+        "The CATE question is: within the profiles represented among recipients, how does"
+      ]
+    },
+    {
+      "page": 19,
+      "characters": 1541,
+      "start": [
+        "12. CATE evaluation: close averages can hide errors",
+        "Compare predicted and known effects for each held-out recipient",
+        "T-learner predictions versus the known expected profile effects. Each dot is a held-out recipient; the diagonal indicates exact"
+      ]
+    },
+    {
+      "page": 20,
+      "characters": 1723,
+      "start": [
+        "13. CATE interpretation along actual baseline variables",
+        "Exploratory subgroup checks using the frozen models",
+        "Version 1. Groups are below versus at/above the recipient median: birth weight 1,950 g, prematurity 6 weeks, and maternal"
+      ]
+    },
+    {
+      "page": 21,
+      "characters": 2211,
+      "start": [
+        "14. Robustness: what drives the result?",
+        "Change one component while keeping the recipient target fixed",
+        "Specification Regression MAE Weighting MAE Combined MAE"
+      ]
+    },
+    {
+      "page": 22,
+      "characters": 2329,
+      "start": [
+        "15. What the comparison teaches us",
+        "A clear conclusion, followed by the boundaries of that conclusion",
+        "The central causal comparison concerns the 139 recipients and their missing untreated outcomes."
+      ]
+    },
+    {
+      "page": 23,
+      "characters": 2326,
+      "start": [
+        "Appendix A. Estimation and implementation",
+        "Technical supporting detail for the three ATT approaches",
+        "Component Fixed implementation"
+      ]
+    },
+    {
+      "page": 24,
+      "characters": 1256,
+      "start": [
+        "Appendix B. Every ATT point estimate",
+        "All outcome versions, with no removal of the stress case",
+        "Version Raw comparison Regression Weighting Combined"
+      ]
+    },
+    {
+      "page": 25,
+      "characters": 2035,
+      "start": [
+        "Appendix C. Uncertainty and stability",
+        "Full intervals and the limits of bootstrap containment",
+        "Version Raw comparison Regression Weighting Combined"
+      ]
+    },
+    {
+      "page": 26,
+      "characters": 1658,
+      "start": [
+        "Appendix D. Supporting CATE methods",
+        "Interactions, T-learning, X-learning, and the full error comparison",
+        "Interaction regression is a fully interacted linear model, implemented as separate arm-specific"
+      ]
+    },
+    {
+      "page": 27,
+      "characters": 1115,
+      "start": [
+        "Appendix E. Calibration and benefit ordering",
+        "Two supporting diagnostics for the CATE question",
+        "Version 1. Each model creates its own low/middle/high predicted-benefit groups, containing 47/46/46 recipients. Solid lines"
+      ]
+    },
+    {
+      "page": 28,
+      "characters": 1698,
+      "start": [
+        "Appendix F. Verified baseline dictionary",
+        "Column identities and the role of each block",
+        "Column Source name Meaning"
+      ]
+    },
+    {
+      "page": 29,
+      "characters": 1857,
+      "start": [
+        "Appendix G. EDA and robustness details",
+        "Additional measured differences and all fixed sensitivity alternatives",
+        "Variable Recipient mean Control mean"
+      ]
+    },
+    {
+      "page": 30,
+      "characters": 2006,
+      "start": [
+        "Appendix H. Reproduction and provenance",
+        "How this revision relates to the completed analysis",
+        "The primary model estimates, tuning choices, fold assignments, bootstrap draws, and original results are"
+      ]
+    },
+    {
+      "page": 31,
+      "characters": 2199,
+      "start": [
+        "References and a short glossary",
+        "Source material and the terms needed to read the argument",
+        "[1] Hill, J. L. (2011). Bayesian Nonparametric Modeling for Causal Inference. Journal of Computational and Graphical"
+      ]
+    }
+  ]
+}

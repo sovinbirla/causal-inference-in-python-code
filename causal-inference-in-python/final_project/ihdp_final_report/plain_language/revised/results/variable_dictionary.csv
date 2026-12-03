@@ -1,0 +1,26 @@
+column,source_name,label,type
+x1,bw,Birth weight,numeric
+x2,b.head,Head circumference at birth,numeric
+x3,preterm,Weeks premature,numeric
+x4,birth.o,Birth order,numeric
+x5,nnhealth,Neonatal health index,numeric
+x6,momage,Maternal age at birth,numeric
+x7,sex,Sex indicator,binary
+x8,twin,Twin indicator,binary
+x9,b.marr,Maternal marital-status indicator,binary
+x10,mom.lths,Less-than-high-school indicator,binary
+x11,mom.hs,High-school indicator,binary
+x12,mom.scoll,Some-college indicator,binary
+x13,cig,Smoking-in-pregnancy indicator,binary
+x14,first,First-born indicator,binary
+x15,booze,Alcohol-in-pregnancy indicator,binary
+x16,drugs,Drug-use-in-pregnancy indicator,binary
+x17,work.dur,Employment-in-pregnancy indicator,binary
+x18,prenatal,Prenatal-care indicator,binary
+x19,ark,Site ARK,binary
+x20,ein,Site EIN,binary
+x21,har,Site HAR,binary
+x22,mia,Site MIA,binary
+x23,pen,Site PEN,binary
+x24,tex,Site TEX,binary
+x25,was,Site WAS,binary
