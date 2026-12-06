@@ -1,4 +1,0 @@
-method_a,method_b,mean_absolute_error_difference,a_lower_error_count
-Regression adjustment,ATT weighting,-0.08962269986086886,9
-Regression adjustment,Doubly robust,-0.046522278000167686,6
-ATT weighting,Doubly robust,0.04310042186070118,4

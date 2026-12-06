@@ -1,6 +1,0 @@
-.venv/
-__pycache__/
-.ipynb_checkpoints/
-data/*.csv
-data/upstream_datasets.py
-figures/*.pdf

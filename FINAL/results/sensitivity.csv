@@ -1,0 +1,101 @@
+version,variant,method,estimate
+1,Primary,OLS regression (ATT),3.976177711893045
+1,Primary,IPW (ATT),3.9211497053404236
+1,Linear-only OLS,OLS regression (ATT),3.8980656057930605
+1,Linear-only OLS,IPW (ATT),3.9211497053404236
+1,Richer propensity,OLS regression (ATT),3.976177711893045
+1,Richer propensity,IPW (ATT),3.9948905775946892
+1,Cap control weights at 95th percentile,OLS regression (ATT),3.976177711893045
+1,Cap control weights at 95th percentile,IPW (ATT),3.9371306253552856
+1,Cap control weights at 99th percentile,OLS regression (ATT),3.976177711893045
+1,Cap control weights at 99th percentile,IPW (ATT),3.9089187279264657
+2,Primary,OLS regression (ATT),3.8753967436763332
+2,Primary,IPW (ATT),3.8223120703592572
+2,Linear-only OLS,OLS regression (ATT),3.9004371409222482
+2,Linear-only OLS,IPW (ATT),3.8223120703592572
+2,Richer propensity,OLS regression (ATT),3.8753967436763332
+2,Richer propensity,IPW (ATT),3.7877477837803655
+2,Cap control weights at 95th percentile,OLS regression (ATT),3.8753967436763332
+2,Cap control weights at 95th percentile,IPW (ATT),3.8388563364817863
+2,Cap control weights at 99th percentile,OLS regression (ATT),3.8753967436763332
+2,Cap control weights at 99th percentile,IPW (ATT),3.840262209626248
+3,Primary,OLS regression (ATT),3.9444183573503917
+3,Primary,IPW (ATT),3.9288328532481023
+3,Linear-only OLS,OLS regression (ATT),3.923580928783687
+3,Linear-only OLS,IPW (ATT),3.9288328532481023
+3,Richer propensity,OLS regression (ATT),3.9444183573503917
+3,Richer propensity,IPW (ATT),3.97192199043721
+3,Cap control weights at 95th percentile,OLS regression (ATT),3.9444183573503917
+3,Cap control weights at 95th percentile,IPW (ATT),3.9401932982468386
+3,Cap control weights at 99th percentile,OLS regression (ATT),3.9444183573503917
+3,Cap control weights at 99th percentile,IPW (ATT),3.932211092926327
+4,Primary,OLS regression (ATT),3.9290775315123043
+4,Primary,IPW (ATT),3.8259892461191214
+4,Linear-only OLS,OLS regression (ATT),3.8987533767611415
+4,Linear-only OLS,IPW (ATT),3.8259892461191214
+4,Richer propensity,OLS regression (ATT),3.9290775315123043
+4,Richer propensity,IPW (ATT),3.849749363017626
+4,Cap control weights at 95th percentile,OLS regression (ATT),3.9290775315123043
+4,Cap control weights at 95th percentile,IPW (ATT),3.864748063199368
+4,Cap control weights at 99th percentile,OLS regression (ATT),3.9290775315123043
+4,Cap control weights at 99th percentile,IPW (ATT),3.822010051200463
+5,Primary,OLS regression (ATT),4.1233662341966735
+5,Primary,IPW (ATT),4.231268334971328
+5,Linear-only OLS,OLS regression (ATT),4.141368330946135
+5,Linear-only OLS,IPW (ATT),4.231268334971328
+5,Richer propensity,OLS regression (ATT),4.1233662341966735
+5,Richer propensity,IPW (ATT),4.1988567553713185
+5,Cap control weights at 95th percentile,OLS regression (ATT),4.1233662341966735
+5,Cap control weights at 95th percentile,IPW (ATT),4.225394748049724
+5,Cap control weights at 99th percentile,OLS regression (ATT),4.1233662341966735
+5,Cap control weights at 99th percentile,IPW (ATT),4.235908764788738
+6,Primary,OLS regression (ATT),4.020304329809332
+6,Primary,IPW (ATT),3.9268365844256983
+6,Linear-only OLS,OLS regression (ATT),3.9412960285373946
+6,Linear-only OLS,IPW (ATT),3.9268365844256983
+6,Richer propensity,OLS regression (ATT),4.020304329809332
+6,Richer propensity,IPW (ATT),3.994799636154918
+6,Cap control weights at 95th percentile,OLS regression (ATT),4.020304329809332
+6,Cap control weights at 95th percentile,IPW (ATT),3.984670581073281
+6,Cap control weights at 99th percentile,OLS regression (ATT),4.020304329809332
+6,Cap control weights at 99th percentile,IPW (ATT),3.9328157942942368
+7,Primary,OLS regression (ATT),3.8409236439768337
+7,Primary,IPW (ATT),3.865947999738347
+7,Linear-only OLS,OLS regression (ATT),3.8351376749033768
+7,Linear-only OLS,IPW (ATT),3.865947999738347
+7,Richer propensity,OLS regression (ATT),3.8409236439768337
+7,Richer propensity,IPW (ATT),3.874777738584811
+7,Cap control weights at 95th percentile,OLS regression (ATT),3.8409236439768337
+7,Cap control weights at 95th percentile,IPW (ATT),3.8599190569502246
+7,Cap control weights at 99th percentile,OLS regression (ATT),3.8409236439768337
+7,Cap control weights at 99th percentile,IPW (ATT),3.868736276055223
+8,Primary,OLS regression (ATT),4.016842763937813
+8,Primary,IPW (ATT),4.077679504617519
+8,Linear-only OLS,OLS regression (ATT),4.0032055649249925
+8,Linear-only OLS,IPW (ATT),4.077679504617519
+8,Richer propensity,OLS regression (ATT),4.016842763937813
+8,Richer propensity,IPW (ATT),4.156608008839593
+8,Cap control weights at 95th percentile,OLS regression (ATT),4.016842763937813
+8,Cap control weights at 95th percentile,IPW (ATT),4.019064958578254
+8,Cap control weights at 99th percentile,OLS regression (ATT),4.016842763937813
+8,Cap control weights at 99th percentile,IPW (ATT),4.060001880513069
+9,Primary,OLS regression (ATT),4.662047397308107
+9,Primary,IPW (ATT),2.9122151232687656
+9,Linear-only OLS,OLS regression (ATT),3.666453093765077
+9,Linear-only OLS,IPW (ATT),2.9122151232687656
+9,Richer propensity,OLS regression (ATT),4.662047397308107
+9,Richer propensity,IPW (ATT),4.4961963006512065
+9,Cap control weights at 95th percentile,OLS regression (ATT),4.662047397308107
+9,Cap control weights at 95th percentile,IPW (ATT),4.083937348456175
+9,Cap control weights at 99th percentile,OLS regression (ATT),4.662047397308107
+9,Cap control weights at 99th percentile,IPW (ATT),3.2626581137588175
+10,Primary,OLS regression (ATT),4.26770480038506
+10,Primary,IPW (ATT),4.314834278747654
+10,Linear-only OLS,OLS regression (ATT),4.290223311796367
+10,Linear-only OLS,IPW (ATT),4.314834278747654
+10,Richer propensity,OLS regression (ATT),4.26770480038506
+10,Richer propensity,IPW (ATT),4.486114307264355
+10,Cap control weights at 95th percentile,OLS regression (ATT),4.26770480038506
+10,Cap control weights at 95th percentile,IPW (ATT),4.061295741556208
+10,Cap control weights at 99th percentile,OLS regression (ATT),4.26770480038506
+10,Cap control weights at 99th percentile,IPW (ATT),4.300474466029936

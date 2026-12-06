@@ -1,0 +1,13 @@
+{
+  "control_ess": 266.9518877930013,
+  "max_control_weight": 2.099616910295635,
+  "control_weight_p99": 1.3714492389540691,
+  "balanced_before": 9,
+  "balanced_after": 25,
+  "max_abs_smd_before": 0.6089743624518588,
+  "max_abs_smd_after": 0.07989840140256539,
+  "primary_guard_count": 0,
+  "bootstrap_guard_count": 0,
+  "ols_smaller_error_versions": 9,
+  "recipients_outside_control_score_range": 0
+}

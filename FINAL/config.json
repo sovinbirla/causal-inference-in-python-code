@@ -1,0 +1,257 @@
+{
+  "title": "IHDP: Estimating ATT with OLS and IPW",
+  "author": "Sovin Birla",
+  "date": "December 4, 2026",
+  "repository": "https://github.com/sovinbirla/causal-inference-in-python-code",
+  "seed": 2026,
+  "folds": 3,
+  "bootstrap_first": 500,
+  "bootstrap_other": 200,
+  "jobs": 4,
+  "manifest": {
+    "revision": "9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd",
+    "files": [
+      {
+        "file": "ihdp_npci_1.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_1.csv",
+        "sha256": "2bdc8b94fdf2f669b1d3d49325fd9359d88418566545003867841312a1653411",
+        "bytes": 161908
+      },
+      {
+        "file": "ihdp_npci_2.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_2.csv",
+        "sha256": "36db2f3d002250bc95e5214477718c939fbe7dfe8df573c4050d8b246d314042",
+        "bytes": 161741
+      },
+      {
+        "file": "ihdp_npci_3.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_3.csv",
+        "sha256": "bd792ce0642468195b2c3f0cd4c521378d7d52d044f153e844d151a87e067518",
+        "bytes": 161557
+      },
+      {
+        "file": "ihdp_npci_4.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_4.csv",
+        "sha256": "ac04602a2f052af1211347bcaff87f7bab356a4a7f42f8c6a81edede51549006",
+        "bytes": 161748
+      },
+      {
+        "file": "ihdp_npci_5.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_5.csv",
+        "sha256": "8f9b3ef4b66e8f9dd240c9851233f4fb483c73c25b6d23c6459c666edb9cd691",
+        "bytes": 161738
+      },
+      {
+        "file": "ihdp_npci_6.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_6.csv",
+        "sha256": "e05192794201c8a8fe1e4a88f12d3367d3d6b568eadb46365557661bff00712e",
+        "bytes": 161972
+      },
+      {
+        "file": "ihdp_npci_7.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_7.csv",
+        "sha256": "246684bfc9e1258e5bdc59c3d1c13c0694a331d1f13026ff79f6c4605e6d3678",
+        "bytes": 162281
+      },
+      {
+        "file": "ihdp_npci_8.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_8.csv",
+        "sha256": "6e88b890ee4ed6274b8ea4285500dd0865ab71e17010ee505f7e2a2d507c4511",
+        "bytes": 161806
+      },
+      {
+        "file": "ihdp_npci_9.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_9.csv",
+        "sha256": "fe959d86a37be9278ef195fbf139b2b8af1b8246b3518208cd00b295d906a98f",
+        "bytes": 161720
+      },
+      {
+        "file": "ihdp_npci_10.csv",
+        "url": "https://raw.githubusercontent.com/AMLab-Amsterdam/CEVAE/9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd/datasets/IHDP/csv/ihdp_npci_10.csv",
+        "sha256": "b9bce7e081f245b7689a3c2b5e4ed37162dca8cd596e0998b73ddc0ac92a4919",
+        "bytes": 161822
+      }
+    ]
+  },
+  "variables": [
+    {
+      "column": "x1",
+      "source_name": "bw",
+      "label": "Birth weight",
+      "type": "numeric"
+    },
+    {
+      "column": "x2",
+      "source_name": "b.head",
+      "label": "Head circumference at birth",
+      "type": "numeric"
+    },
+    {
+      "column": "x3",
+      "source_name": "preterm",
+      "label": "Weeks premature",
+      "type": "numeric"
+    },
+    {
+      "column": "x4",
+      "source_name": "birth.o",
+      "label": "Birth order",
+      "type": "numeric"
+    },
+    {
+      "column": "x5",
+      "source_name": "nnhealth",
+      "label": "Neonatal health index",
+      "type": "numeric"
+    },
+    {
+      "column": "x6",
+      "source_name": "momage",
+      "label": "Maternal age at birth",
+      "type": "numeric"
+    },
+    {
+      "column": "x7",
+      "source_name": "sex",
+      "label": "Sex indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x8",
+      "source_name": "twin",
+      "label": "Twin indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x9",
+      "source_name": "b.marr",
+      "label": "Maternal marital-status indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x10",
+      "source_name": "mom.lths",
+      "label": "Less-than-high-school indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x11",
+      "source_name": "mom.hs",
+      "label": "High-school indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x12",
+      "source_name": "mom.scoll",
+      "label": "Some-college indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x13",
+      "source_name": "cig",
+      "label": "Smoking-in-pregnancy indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x14",
+      "source_name": "first",
+      "label": "First-born indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x15",
+      "source_name": "booze",
+      "label": "Alcohol-in-pregnancy indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x16",
+      "source_name": "drugs",
+      "label": "Drug-use-in-pregnancy indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x17",
+      "source_name": "work.dur",
+      "label": "Employment-in-pregnancy indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x18",
+      "source_name": "prenatal",
+      "label": "Prenatal-care indicator",
+      "type": "binary"
+    },
+    {
+      "column": "x19",
+      "source_name": "ark",
+      "label": "Site ARK",
+      "type": "binary"
+    },
+    {
+      "column": "x20",
+      "source_name": "ein",
+      "label": "Site EIN",
+      "type": "binary"
+    },
+    {
+      "column": "x21",
+      "source_name": "har",
+      "label": "Site HAR",
+      "type": "binary"
+    },
+    {
+      "column": "x22",
+      "source_name": "mia",
+      "label": "Site MIA",
+      "type": "binary"
+    },
+    {
+      "column": "x23",
+      "source_name": "pen",
+      "label": "Site PEN",
+      "type": "binary"
+    },
+    {
+      "column": "x24",
+      "source_name": "tex",
+      "label": "Site TEX",
+      "type": "binary"
+    },
+    {
+      "column": "x25",
+      "source_name": "was",
+      "label": "Site WAS",
+      "type": "binary"
+    }
+  ],
+  "source_scales": {
+    "bw": {
+      "mean": 1803.540829986613,
+      "sd": 462.6173374881431
+    },
+    "b.head": {
+      "mean": 29.50766429510053,
+      "sd": 2.501475469890222
+    },
+    "preterm": {
+      "mean": 6.969210174029451,
+      "sd": 2.6855516090821645
+    },
+    "birth.o": {
+      "mean": 1.8447121820615797,
+      "sd": 0.9603301858440958
+    },
+    "nnhealth": {
+      "mean": 99.06425702811245,
+      "sd": 15.99559740294221
+    },
+    "momage": {
+      "mean": 25.179384203480588,
+      "sd": 6.03807873371564
+    }
+  },
+  "source_baseline_revision": "ba08244f35575831d81990c505e70f4fc2e69d80",
+  "baseline_original_units_sha256": "644d1c2d35a600ae997e8cc4b67b7686feaddd28bfb7f338bb2b9ec43f9a749d",
+  "source_rdata_sha256": "b5a96fe240c01ef3348553db0fc5622fd8086e79466663df4ceb8e546cfb359c"
+}

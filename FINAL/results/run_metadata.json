@@ -1,0 +1,29 @@
+{
+  "python": "3.12.15",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "data_revision": "9081f863e24ce21bd34c8d6a41bf0edc7d1b65dd",
+  "seed": 2026,
+  "folds": 3,
+  "bootstrap_first": 500,
+  "bootstrap_other": 200,
+  "jobs": 4,
+  "methods": [
+    "OLS regression (ATT)",
+    "IPW (ATT)"
+  ],
+  "oracle_used_for_fitting": false,
+  "validation_estimates": {
+    "OLS regression (ATT)": 2.476632105462464,
+    "IPW (ATT)": 2.4267996957628113
+  },
+  "runtime_seconds": 57.02450609207153,
+  "standalone_analysis": true
+}

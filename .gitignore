@@ -143,3 +143,7 @@ data/img/*
 
 # uv
 uv.lock
+
+# Local assignments and working final-project drafts
+/Assignment7/
+/causal-inference-in-python/final_project/

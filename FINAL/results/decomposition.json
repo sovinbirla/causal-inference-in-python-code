@@ -1,0 +1,6 @@
+{
+  "observed_recipient_mean": 6.432417812422448,
+  "ols_predicted_untreated_mean": 2.4562401005294032,
+  "ipw_weighted_untreated_mean": 2.511268107082024,
+  "control_weight_sum": 153.93380970978492
+}

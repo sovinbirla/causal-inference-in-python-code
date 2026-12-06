@@ -1,0 +1,28 @@
+{
+  "methods": [
+    "OLS regression (ATT)",
+    "IPW (ATT)"
+  ],
+  "outcome_versions": 10,
+  "primary_result_rows": 20,
+  "paired_bootstrap_draws": 2300,
+  "bootstrap_quantiles_verified": true,
+  "point_estimate_formulas_verified": true,
+  "metric_summaries_verified": true,
+  "notebook_code_cells_executed": 7,
+  "notebook_errors": 0,
+  "embedded_figures": 6,
+  "all_seven_sections_present": true,
+  "verbatim_bullet_prompts_verified": 16,
+  "pdf_pages": 15,
+  "pdf_bookmarks": 15,
+  "pdf_margins_verified": true,
+  "isolated_notebook_setup_and_point_estimates_verified": true,
+  "requires_previous_analysis_folders": false,
+  "deliverable_sha256": {
+    "ihdp_ols_ipw_att_report.pdf": "2b7a722d5a66d9a539378d4b62e0b449a3516e2c6ab67b435aa9fb128dab3f99",
+    "ihdp_ols_ipw_att.ipynb": "31296fadb1a4866a58ead178773216f34b54fc29ec0df2f26290c062027f6148"
+  },
+  "all_pdf_pages_rendered": true,
+  "matches_prior_verified_estimates_and_intervals": true
+}
